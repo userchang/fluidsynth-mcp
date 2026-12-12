@@ -1,5 +1,7 @@
 # fluidsynth-mcp
 
+English | [简体中文](./README_ZH.md)
+
 A standalone, standard [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server built with Python (`mcp` SDK, `mido`) and **FluidSynth** for expressive multi-track MIDI composition and SoundFont (`.sf2` / `.sf3`) audio synthesis.
 
 Compatible with any MCP-capable host or AI client (Antigravity, Claude Desktop, Cursor, Codex, etc.).
